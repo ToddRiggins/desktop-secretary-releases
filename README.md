@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://toddriggins.github.io/desktop-secretary-releases/">
-    <img alt="Download Desktop Secretary 0.6.12" src="https://img.shields.io/badge/Download-0.6.12-46d39a?style=for-the-badge">
+    <img alt="Download Desktop Secretary 0.6.13" src="https://img.shields.io/badge/Download-0.6.13-46d39a?style=for-the-badge">
   </a>
   <a href="https://github.com/ToddRiggins/desktop-secretary">
     <img alt="Source repository" src="https://img.shields.io/badge/Source-desktop--secretary-62cdfd?style=for-the-badge">
@@ -27,14 +27,14 @@ back here.
 
 ## ⬇️ Latest release
 
-**Desktop Secretary 0.6.12**
+**Desktop Secretary 0.6.13**
 
 <p align="center">
   <img src="group-preview.png" alt="Desktop Secretary group with colored tabs and real files" width="760">
 </p>
 
 - [Open the download page](https://toddriggins.github.io/desktop-secretary-releases/)
-- [Release notes](https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.6.12)
+- [Release notes](https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.6.13)
 
 The installer is per-user and does not require administrator rights. It
 installs to `%LOCALAPPDATA%\Programs\Desktop Secretary`, adds Start-menu and
@@ -72,7 +72,7 @@ specifically so the updater can read the feed.
 
 | Version | Installer |
 |---|---|
-| 0.6.12 | [Download page](https://toddriggins.github.io/desktop-secretary-releases/) |
+| 0.6.13 | [Download page](https://toddriggins.github.io/desktop-secretary-releases/) |
 
 ## 🗃️ What the installer does
 
