@@ -1,0 +1,91 @@
+<p align="center">
+  <img src="banner.svg" alt="Desktop Secretary — tabbed desktop groups for Windows" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/ToddRiggins/desktop-secretary-releases/releases/latest">
+    <img alt="Download Desktop Secretary 0.6.2" src="https://img.shields.io/badge/Download-0.6.2-46d39a?style=for-the-badge">
+  </a>
+  <a href="https://github.com/ToddRiggins/desktop-secretary">
+    <img alt="Source repository" src="https://img.shields.io/badge/Source-desktop--secretary-62cdfd?style=for-the-badge">
+  </a>
+  <img alt="Windows 10/11" src="https://img.shields.io/badge/Windows-10%20%2F%2011-a78bfa?style=for-the-badge">
+  <img alt="MIT License" src="https://img.shields.io/badge/license-MIT-f4c76b?style=for-the-badge">
+</p>
+
+# Desktop Secretary — downloads & update feed
+
+This **public** repository hosts the installers, release notes, and the update
+feed for **Desktop Secretary**.
+
+The application source code lives in the source repository:
+
+➡️ **[ToddRiggins/desktop-secretary](https://github.com/ToddRiggins/desktop-secretary)**
+
+⬅️ From the source repository, use the **Releases & update feed** link to come
+back here.
+
+## ⬇️ Latest release
+
+**Desktop Secretary 0.6.2**
+
+<p align="center">
+  <img src="group-preview.png" alt="Desktop Secretary group with colored tabs and real files" width="760">
+</p>
+
+- [Download the installer](https://github.com/ToddRiggins/desktop-secretary-releases/releases/latest/download/DesktopSecretary-Setup-0.6.2.exe)
+- [Release notes](https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.6.2)
+- [All releases](https://github.com/ToddRiggins/desktop-secretary-releases/releases)
+
+The installer is per-user and does not require administrator rights. It
+installs to `%LOCALAPPDATA%\Programs\Desktop Secretary`, adds Start-menu and
+optional desktop shortcuts, and registers an uninstaller in Windows Settings →
+Apps.
+
+## 🔗 Repository map
+
+| Repository | Purpose |
+|---|---|
+| **[desktop-secretary](https://github.com/ToddRiggins/desktop-secretary)** | Source code, issues, development |
+| **[desktop-secretary-releases](https://github.com/ToddRiggins/desktop-secretary-releases)** | This repository: installers, release notes, public update feed |
+| **[Source releases page](https://github.com/ToddRiggins/desktop-secretary/releases)** | Source-tagged releases and source archives |
+| **[Manual](https://github.com/ToddRiggins/desktop-secretary/blob/main/docs/manual.html)** | Full usage guide |
+
+## 🔄 How the update feed works
+
+Desktop Secretary checks this repository automatically two seconds after
+startup, and whenever **Check for updates…** is chosen:
+
+```text
+GET https://api.github.com/repos/ToddRiggins/desktop-secretary-releases/releases/latest
+```
+
+It compares the latest release tag with the running version, falling back to the releases list if needed. When a newer
+version exists, the app offers **Download / Cancel**,
+shows download progress, verifies the installer with SHA-256, and then offers to
+launch it. Automatic checks are cached for 24 hours. When up to date or offline,
+the startup check stays silent.
+
+No account, token, or authentication is needed: this repository is public
+specifically so the updater can read the feed.
+
+## 📚 Versions
+
+| Version | Installer |
+|---|---|
+| 0.6.2 | [DesktopSecretary-Setup-0.6.2.exe](https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.6.2/DesktopSecretary-Setup-0.6.2.exe) |
+
+## 🗃️ What the installer does
+
+- Installs `DesktopSecretary.exe`, the manual, README, and license under
+  `%LOCALAPPDATA%\Programs\Desktop Secretary`.
+- Adds a Start-menu shortcut and an optional desktop shortcut.
+- Optionally starts the app with Windows.
+- Adds an uninstaller under **Settings → Apps → Installed apps**.
+- The uninstaller removes the app but **does not delete grouped files** under
+  `%LOCALAPPDATA%\Desktop Secretary\Groups`.
+
+## 📄 License
+
+MIT. The application source and full license are in the
+[source repository](https://github.com/ToddRiggins/desktop-secretary).
