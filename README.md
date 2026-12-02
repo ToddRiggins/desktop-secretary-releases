@@ -34,6 +34,7 @@ back here.
 </p>
 
 - [Download the installer](https://github.com/ToddRiggins/desktop-secretary-releases/releases/latest/download/DesktopSecretary-Setup-0.6.2.exe)
+- [Standalone download page](https://toddriggins.github.io/desktop-secretary-releases/)
 - [Release notes](https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.6.2)
 - [All releases](https://github.com/ToddRiggins/desktop-secretary-releases/releases)
 
