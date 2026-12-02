@@ -73,7 +73,6 @@ specifically so the updater can read the feed.
 | Version | Installer |
 |---|---|
 | 0.6.9 | [Download page](https://toddriggins.github.io/desktop-secretary-releases/) |
-| 0.6.8 | [Download page](https://toddriggins.github.io/desktop-secretary-releases/) |
 
 ## 🗃️ What the installer does
 
