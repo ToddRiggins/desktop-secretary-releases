@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Desktop Secretary 0.6.2 download</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #111318;
+      --surface: #1b1e24;
+      --border: #303640;
+      --text: #f3f3f3;
+      --muted: #a6a6a6;
+      --accent: #62cdfd;
+      --success: #46d39a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.6 "Segoe UI", system-ui, sans-serif;
+    }
+    main { width: min(900px, calc(100% - 32px)); margin: 0 auto; padding: 32px 0 56px; }
+    img.banner { display: block; width: 100%; border-radius: 12px; }
+    h1 { font-size: clamp(30px, 5vw, 48px); line-height: 1.1; margin: 28px 0 8px; }
+    p { color: var(--muted); }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+      margin-top: 24px;
+    }
+    .download {
+      display: inline-block;
+      background: var(--success);
+      color: #07130d;
+      font-weight: 700;
+      padding: 12px 20px;
+      border-radius: 8px;
+      text-decoration: none;
+      margin: 8px 8px 8px 0;
+    }
+    .secondary {
+      display: inline-block;
+      border: 1px solid var(--border);
+      color: var(--text);
+      padding: 11px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    code { color: var(--accent); word-break: break-all; }
+    table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+    th, td { text-align: left; padding: 10px 0; border-bottom: 1px solid var(--border); }
+    th { color: var(--muted); font-weight: 600; }
+    .note { border-left: 3px solid #f4c76b; padding-left: 14px; }
+    ul { color: var(--muted); }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+<main>
+  <img class="banner" src="banner.svg" alt="Desktop Secretary">
+  <h1>Desktop Secretary 0.6.2</h1>
+  <p>Native Windows desktop groups with tabs, drag-in/drag-out files, Peek, quick-hide, and latest-first updates.</p>
+
+  <div class="card">
+    <a class="download" href="https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.6.2/DesktopSecretary-Setup-0.6.2.exe">Download installer</a>
+    <a class="secondary" href="https://github.com/ToddRiggins/desktop-secretary-releases/releases/download/v0.6.2/DesktopSecretary-Setup-0.6.2.exe.sha256">Checksum</a>
+    <a class="secondary" href="https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.6.2">Release notes</a>
+
+    <table>
+      <tr><th>Installer</th><td><code>DesktopSecretary-Setup-0.6.2.exe</code></td></tr>
+      <tr><th>Size</th><td>2,343,620 bytes</td></tr>
+      <tr><th>SHA-256</th><td><code>df10c7bb85cc960fc0474357aa1fb3c65822924d2a289314b2e96a671d6d3106</code></td></tr>
+      <tr><th>Platform</th><td>Windows 10 / 11 x64</td></tr>
+      <tr><th>Install</th><td>Per-user; no administrator rights</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>What changed</h2>
+    <ul>
+      <li>Peek: <code>Ctrl+Alt+P</code> temporarily raises groups above other windows.</li>
+      <li>Quick-hide: <code>Ctrl+Alt+H</code> hides or restores all groups.</li>
+      <li>Groups stay behind normal app windows and do not activate when clicked.</li>
+      <li>Update checks query the latest release first, avoiding stale release lists.</li>
+      <li>Groups can shrink to one visible row of items.</li>
+    </ul>
+  </div>
+
+  <p class="note">The installer is unsigned. Windows SmartScreen may show a warning; choose <strong>More info → Run anyway</strong>.</p>
+  <p><a href="https://github.com/ToddRiggins/desktop-secretary">Source code and full manual</a></p>
+</main>
+</body>
+</html>
