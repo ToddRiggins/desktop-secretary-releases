@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://toddriggins.github.io/desktop-secretary-releases/">
-    <img alt="Download Desktop Secretary 0.6.23" src="https://img.shields.io/badge/Download-0.6.23-46d39a?style=for-the-badge">
+    <img alt="Download Desktop Secretary 0.6.24" src="https://img.shields.io/badge/Download-0.6.24-46d39a?style=for-the-badge">
   </a>
   <a href="https://github.com/ToddRiggins/desktop-secretary">
     <img alt="Source repository" src="https://img.shields.io/badge/Source-desktop--secretary-62cdfd?style=for-the-badge">
@@ -27,14 +27,14 @@ back here.
 
 ## ⬇️ Latest release
 
-**Desktop Secretary 0.6.23**
+**Desktop Secretary 0.6.24**
 
 <p align="center">
   <img src="group-preview.png" alt="Desktop Secretary group with colored Work, Games, and Archive tabs, real files, and the current status bar" width="760">
 </p>
 
 - [Open the download page](https://toddriggins.github.io/desktop-secretary-releases/)
-- [Release notes](https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.6.23)
+- [Release notes](https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.6.24)
 
 The installer is per-user and does not require administrator rights. It
 installs to `%LOCALAPPDATA%\Programs\Desktop Secretary`, adds Start-menu and
@@ -48,7 +48,8 @@ Apps.
 - Groups stay at the bottom of the non-topmost z-order; Peek remains the exception.
 - Persistent folder-size cache with incremental nested updates.
 - About now credits Todd Riggins and links ExoDev.Com, GitHub, and the Desktop Secretary home page.
-- Documentation and About links bring the default browser to the foreground.
+- Documentation and About links raise the existing browser window before opening the target.
+- Existing default-browser windows are found by executable and restored before the URL is handed off.
 
 ## 🔗 Repository map
 
@@ -81,7 +82,8 @@ specifically so the updater can read the feed.
 
 | Version | Installer |
 |---|---|
-| 0.6.23 | [Download page](https://toddriggins.github.io/desktop-secretary-releases/) |
+| 0.6.24 | [Download page](https://toddriggins.github.io/desktop-secretary-releases/) |
+| 0.6.23 | [Release notes](https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.6.23) |
 
 ## 🗃️ What the installer does
 
