@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://toddriggins.github.io/desktop-secretary-releases/">
-    <img alt="Download Desktop Secretary 0.6.28" src="https://img.shields.io/badge/Download-0.6.28-46d39a?style=for-the-badge">
+    <img alt="Download Desktop Secretary 0.6.29" src="https://img.shields.io/badge/Download-0.6.29-46d39a?style=for-the-badge">
   </a>
   <a href="https://github.com/ToddRiggins/desktop-secretary">
     <img alt="Source repository" src="https://img.shields.io/badge/Source-desktop--secretary-62cdfd?style=for-the-badge">
@@ -27,14 +27,14 @@ back here.
 
 ## ⬇️ Latest release
 
-**Desktop Secretary 0.6.28**
+**Desktop Secretary 0.6.29**
 
 <p align="center">
   <img src="group-preview.png" alt="Desktop Secretary group with colored Work, Games, and Archive tabs, real files, and the current status bar" width="760">
 </p>
 
 - [Open the download page](https://toddriggins.github.io/desktop-secretary-releases/)
-- [Release notes](https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.6.28)
+- [Release notes](https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.6.29)
 
 The installer is per-user and does not require administrator rights. It
 installs to `%LOCALAPPDATA%\Programs\Desktop Secretary`, adds Start-menu and
@@ -43,6 +43,9 @@ Apps.
 
 ### What’s new
 
+- Clicking or moving a group raises it above other groups while keeping it below normal apps.
+- The raised order is preserved through group moves and resizes.
+- The group surface is more opaque so groups behind it do not bleed through.
 - Flat hide and roll-up/expand buttons now sit at the group header's top right.
 - Show all groups and Quick-hide groups moved to the tray menu.
 - Peek groups, Reopen hidden tab, and Delete hidden group were removed from the group menu.
@@ -91,7 +94,8 @@ specifically so the updater can read the feed.
 
 | Version | Installer |
 |---|---|
-| 0.6.28 | [Download page](https://toddriggins.github.io/desktop-secretary-releases/) |
+| 0.6.29 | [Download page](https://toddriggins.github.io/desktop-secretary-releases/) |
+| 0.6.28 | [Release notes](https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.6.28) |
 | 0.6.26 | [Release notes](https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.6.26) |
 | 0.6.25 | [Release notes](https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.6.25) |
 | 0.6.24 | [Release notes](https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.6.24) |
