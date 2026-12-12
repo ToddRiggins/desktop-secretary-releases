@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://toddriggins.github.io/desktop-secretary-releases/">
-    <img alt="Download Desktop Secretary 0.6.25" src="https://img.shields.io/badge/Download-0.6.25-46d39a?style=for-the-badge">
+    <img alt="Download Desktop Secretary 0.6.26" src="https://img.shields.io/badge/Download-0.6.26-46d39a?style=for-the-badge">
   </a>
   <a href="https://github.com/ToddRiggins/desktop-secretary">
     <img alt="Source repository" src="https://img.shields.io/badge/Source-desktop--secretary-62cdfd?style=for-the-badge">
@@ -27,14 +27,14 @@ back here.
 
 ## ⬇️ Latest release
 
-**Desktop Secretary 0.6.25**
+**Desktop Secretary 0.6.26**
 
 <p align="center">
   <img src="group-preview.png" alt="Desktop Secretary group with colored Work, Games, and Archive tabs, real files, and the current status bar" width="760">
 </p>
 
 - [Open the download page](https://toddriggins.github.io/desktop-secretary-releases/)
-- [Release notes](https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.6.25)
+- [Release notes](https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.6.26)
 
 The installer is per-user and does not require administrator rights. It
 installs to `%LOCALAPPDATA%\Programs\Desktop Secretary`, adds Start-menu and
@@ -43,6 +43,9 @@ Apps.
 
 ### What’s new
 
+- Tray menu lists every group alphabetically with a rounded tab-color name; selecting one shows or hides that group.
+- Tray and group menus use a dark background with no white popup outline.
+- Diagnostics is back in the tray menu; group menus keep only group-related actions.
 - Details and List views reserve space between right-aligned text and the scrollbar.
 - Clicking outside a group clears its item selection and highlight.
 - A stale development autostart entry no longer starts a second empty group at login.
@@ -85,7 +88,8 @@ specifically so the updater can read the feed.
 
 | Version | Installer |
 |---|---|
-| 0.6.25 | [Download page](https://toddriggins.github.io/desktop-secretary-releases/) |
+| 0.6.26 | [Download page](https://toddriggins.github.io/desktop-secretary-releases/) |
+| 0.6.25 | [Release notes](https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.6.25) |
 | 0.6.24 | [Release notes](https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.6.24) |
 | 0.6.23 | [Release notes](https://github.com/ToddRiggins/desktop-secretary-releases/releases/tag/v0.6.23) |
 
