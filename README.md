@@ -9,7 +9,7 @@
   <a href="https://github.com/ToddRiggins/desktop-secretary">
     <img alt="Source repository" src="https://img.shields.io/badge/Source-desktop--secretary-62cdfd?style=for-the-badge">
   </a>
-  <img alt="Windows 10/11" src="https://img.shields.io/badge/Windows-10%20%2F%2011-a78bfa?style=for-the-badge">
+  <img alt="Windows 11" src="https://img.shields.io/badge/Windows-11-a78bfa?style=for-the-badge">
   <img alt="MIT License" src="https://img.shields.io/badge/license-MIT-f4c76b?style=for-the-badge">
 </p>
 
