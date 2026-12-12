@@ -30,7 +30,7 @@ back here.
 **Desktop Secretary 0.6.29**
 
 <p align="center">
-  <img src="group-preview.png" alt="Desktop Secretary group with colored Work, Games, and Archive tabs, real files, and the current status bar" width="760">
+  <img src="group-preview.png" alt="Desktop Secretary group with Work, Games, and Archive tabs, header hide/roll-up buttons, real files, and the current status bar" width="760">
 </p>
 
 - [Open the download page](https://toddriggins.github.io/desktop-secretary-releases/)
